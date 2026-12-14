@@ -50,7 +50,7 @@ nav a:hover,nav a:focus-visible{color:var(--em)}nav a.cta:hover{color:var(--bg);
 </style>
 <header class="hero" id="top">
   <div class="in">
-    <div class="role">AI &amp; Automation Developer · Voice AI</div>
+    <div class="role">AI &amp; Automation Developer · Agentic Automation</div>
     <h1>ประกาศิต บริบูรณ์</h1>
     <p>ผมออกแบบระบบที่ให้ RPA, AI agent และคนทำงานร่วมกัน ให้ AI ทำงานค้นหาและวิเคราะห์ ใช้กฎที่ชัดเจนคุมตัวเลข และให้คนเป็นผู้ตัดสินใจในจุดที่สำคัญ</p>
     <a class="go" href="#list">ดูผลงาน</a>
@@ -73,54 +73,6 @@ nav a:hover,nav a:focus-visible{color:var(--em)}nav a.cta:hover{color:var(--bg);
   <div id="rows"></div>
 </div></section>
 
-<style>
-.feat{background:var(--sky);border-bottom:1px solid var(--line)}.feat .tag{color:var(--em)}
-.feat .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
-.feat h2{margin:10px 0 16px}
-.feat ol{margin:0;padding-left:22px}.feat li{margin-bottom:6px}
-.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:18px}
-.stats div{font-size:14px;font-weight:600}.stats b{display:block;font-size:30px;line-height:1}
-.flow{display:grid;gap:8px}
-.flow div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:600;font-size:15px}
-.flow small{display:block;font-weight:400;color:var(--mute)}
-.flow i{font-style:normal;text-align:center;color:var(--em);font-weight:700;line-height:1}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--em);border-radius:99px;color:var(--em);background:var(--bg);font-weight:600;text-decoration:none}
-.btn.p{background:var(--em);color:var(--bg)}
-.btn:focus-visible{outline:3px solid var(--em);outline-offset:2px}
-@media(max-width:820px){.feat .grid{grid-template-columns:1fr}}
-</style>
-<section class="feat" id="work">
-  <div class="wrap grid">
-    <div>
-      <span class="tag">ผลงานล่าสุด</span><span class="tag">Voice AI</span>
-      <h2>บอทเสียงภาษาไทยโทรขายสินค้า OSUKA</h2>
-      <p>บอทโทรออกที่แนะนำเลื่อยตัดกิ่งสูงไร้สาย OCPS427-D1 โดยทำตามกฎความปลอดภัย 5 ข้อ ราคาและข้อมูลสินค้าดึงจากไฟล์ผ่าน tool เท่านั้น LLM ไม่ได้จำเอง</p>
-      <ol>
-        <li>ประโยคแรกบอกว่าเป็น AI และถามว่าสะดวกคุยไหม</li>
-        <li>ตรวจ consent ก่อนโทร ลูกค้าที่ไม่ยินยอมจะไม่ถูกโทรเลย</li>
-        <li>ถ้าไม่รู้คำตอบ ให้คนติดต่อกลับแทนการเดา</li>
-        <li>ลูกค้าบอกหยุด จบสายภายใน 2 ตาและบันทึก DO_NOT_CALL</li>
-        <li>เสนอขายไม่เกิน 2 ครั้ง สายยาวไม่เกิน 3 นาที</li>
-      </ol>
-      <div class="stats">
-        <div><b>15/15</b>เคส QA ผ่าน</div>
-        <div><b>15</b>pytest ผ่าน</div>
-        <div><b>11</b>บั๊กที่บันทึกและแก้</div>
-      </div>
-      <div class="btns">
-        <a class="btn p" href="https://drive.google.com/file/d/1qf8cmTSZsrT4_pXhVnCl7dPOAyWRog0t/view?usp=sharing" target="_blank" rel="noopener">ดูคลิปเดโม</a>
-        <a class="btn" href="https://github.com/pragasit-blip/voicebot-practice" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-    <div class="flow" aria-label="สถาปัตยกรรมของบอท">
-      <div>คอนโซลบนเบราว์เซอร์<small>เลือกลูกค้า ตรวจสถานะ consent แล้วเริ่มสาย</small></div><i>↓</i>
-      <div>ElevenLabs Agent<small>ฟังเสียง → LLM → พูดเสียงไทย</small></div><i>↓</i>
-      <div>FastAPI + rules.py<small>get_price, log_outcome, book_callback</small></div><i>↓</i>
-      <div>CRM จำลอง<small>บันทึกผลสาย + webhook หลังวางสายกันข้อมูลหาย</small></div>
-    </div>
-  </div>
-</section>
 
 <style>
 .proj{border-bottom:1px solid var(--line);background:var(--bg)}.proj:nth-of-type(even){background:var(--card)}
@@ -217,7 +169,7 @@ nav a:hover,nav a:focus-visible{color:var(--em)}nav a.cta:hover{color:var(--bg);
 
 <style>
 .small{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-.box{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg)}
+.box{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--card)}
 .box h3{font-size:22px;margin:8px 0}
 .box p{margin:0 0 8px}
 .box .st{color:var(--mute);font-size:14px;margin-bottom:12px}
@@ -225,7 +177,7 @@ nav a:hover,nav a:focus-visible{color:var(--em)}nav a.cta:hover{color:var(--bg);
 .box{display:flex;flex-direction:column}
 @media(max-width:820px){.small{grid-template-columns:1fr}}
 </style>
-<section id="more" style="background:var(--card);border-bottom:1px solid var(--line)"><div class="wrap">
+<section id="more" style="background:var(--bg);border-bottom:1px solid var(--line)"><div class="wrap">
   <h2 style="margin-bottom:22px">งานอื่น</h2>
   <div class="small">
     <div class="box">
@@ -305,7 +257,7 @@ footer h2{max-width:14em}
 footer a{font-weight:600;color:inherit}
 </style>
 <footer id="contact"><div class="wrap">
-  <h2>ยินดีพูดคุยเรื่องงาน Voice AI และ Automation</h2>
+  <h2>ยินดีพูดคุยเรื่องงาน AI และ Automation</h2>
   <div>
     <div>อีเมล: <a href="mailto:pragasit116@gmail.com">pragasit116@gmail.com</a></div>
     <div>GitHub: <a href="https://github.com/pragasit-blip" target="_blank" rel="noopener">github.com/pragasit-blip</a></div>
@@ -314,8 +266,7 @@ footer a{font-weight:600;color:inherit}
 </div></footer>
 
 <script>{
-const P=[["บอทเสียงโทรขาย OSUKA","Voice AI · งานล่าสุด","ElevenLabs · FastAPI · pytest","work"],
-["Sourcing & Scoring Agent","ทำให้องค์กร · ออกรายการสด","Maestro · Agent Builder · Web Search","sourcing"],
+const P=[["Sourcing & Scoring Agent","ทำให้องค์กร · ออกรายการสด","Maestro · Agent Builder · Web Search","sourcing"],
 ["FreshFlow วางแผนสั่งซื้อ","Demo","Maestro · Agent · RPA","freshflow"],
 ["OTP Login Automation","Demo บนระบบจำลอง","UiPath Studio · App Task","otp"],
 ["Leave Approval & Autopilot เคลมประกัน","Demo","RPA · Agent · Autopilot","more"],

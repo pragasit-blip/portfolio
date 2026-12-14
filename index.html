@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ประกาศิต บริบูรณ์ · ผลงาน</title>
+<meta name="claude:search" content="Personal portfolio page in Thai for an AI and automation developer. Full-bleed stage photo hero with a centered large name and a button, then a list of projects as rows, then white and sky-blue project sections with screenshots, events, work history and skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Sora:wght@700;800&family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1622);--ink:light-dark(#0b0d10,#eef1f5);--mute:light-dark(#55606d,#9aa6b4);--em:light-dark(#1769c2,#7db8f0);--pk:light-dark(#e8f3fd,#13263a);--card:light-dark(#f1f6fb,#0f1d2c);--line:light-dark(#d3e4f5,#22384f);--sky:light-dark(#dcecfb,#10233a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Inter Tight","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sora","Noto Sans Thai",sans-serif;font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,42px)}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 12px;border:1px solid currentColor;border-radius:99px;opacity:.9;margin:0 6px 6px 0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;white-space:nowrap}
+nav .logo{margin-right:auto;border:2px solid var(--ink);border-radius:8px;padding:4px 12px;line-height:1.15;text-decoration:none}
+nav .logo b{display:block;font-family:"Sora","Noto Sans Thai",sans-serif;font-size:18px}
+nav .logo span{font-size:13px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}
+nav a.cta{background:var(--em);color:var(--bg);padding:10px 18px;border-radius:8px}
+nav a:hover,nav a:focus-visible{color:var(--em)}nav a.cta:hover{color:var(--bg);opacity:.9}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top"><b>Pragasit B.</b><span>AI &amp; Automation Developer</span></a><a href="#list">ผลงาน</a><a href="#events">อีเวนต์</a><a href="#exp">ประสบการณ์</a><a class="cta" href="#contact">ติดต่อ</a></div></nav>
+
+<style>
+.hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;color:#fff;background:#0b1622 url(img/stage.jpg) center 30%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,36,.55),rgba(8,20,36,.75))}
+.hero .in{position:relative;max-width:900px;padding:80px 20px;display:grid;gap:20px;justify-items:center}
+.hero .role{font-size:18px;font-weight:600;color:#bfe0ff}
+.hero h1{font-size:clamp(44px,8vw,92px);line-height:1;font-weight:800}
+.hero p{margin:0;max-width:36em;font-size:19px}
+.hero .go{display:inline-flex;align-items:center;min-height:52px;padding:0 34px;background:var(--em);color:#fff;border-radius:8px;font-size:18px;font-weight:600;text-decoration:none}
+.hero .go:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero .cap{position:absolute;right:16px;bottom:14px;font-size:13px;opacity:.8}
+</style>
+<header class="hero" id="top">
+  <div class="in">
+    <div class="role">AI &amp; Automation Developer · Voice AI</div>
+    <h1>ประกาศิต บริบูรณ์</h1>
+    <p>ผมออกแบบระบบที่ให้ RPA, AI agent และคนทำงานร่วมกัน ให้ AI ทำงานค้นหาและวิเคราะห์ ใช้กฎที่ชัดเจนคุมตัวเลข และให้คนเป็นผู้ตัดสินใจในจุดที่สำคัญ</p>
+    <a class="go" href="#list">ดูผลงาน</a>
+  </div>
+  <span class="cap">บนเวที UiPath FUSION Summit Bangkok</span>
+</header>
+
+<style>
+.list{background:var(--bg);padding:56px 0;border-bottom:1px solid var(--line)}
+.list h2{margin-bottom:24px}
+.row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row b{font-family:"Sora","Noto Sans Thai",sans-serif;font-size:19px}
+.row small{display:block;color:var(--mute);font-size:14px}
+.row span{font-size:14px;color:var(--mute)}
+.row a{background:var(--em);color:var(--bg);padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:640px){.row{grid-template-columns:1fr auto}.row span{display:none}}
+</style>
+<section class="list" id="list"><div class="wrap">
+  <h2>ผลงาน</h2>
+  <div id="rows"></div>
+</div></section>
+
+<style>
+.feat{background:var(--sky);border-bottom:1px solid var(--line)}.feat .tag{color:var(--em)}
+.feat .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.feat h2{margin:10px 0 16px}
+.feat ol{margin:0;padding-left:22px}.feat li{margin-bottom:6px}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:18px}
+.stats div{font-size:14px;font-weight:600}.stats b{display:block;font-size:30px;line-height:1}
+.flow{display:grid;gap:8px}
+.flow div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:600;font-size:15px}
+.flow small{display:block;font-weight:400;color:var(--mute)}
+.flow i{font-style:normal;text-align:center;color:var(--em);font-weight:700;line-height:1}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--em);border-radius:99px;color:var(--em);background:var(--bg);font-weight:600;text-decoration:none}
+.btn.p{background:var(--em);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+@media(max-width:820px){.feat .grid{grid-template-columns:1fr}}
+</style>
+<section class="feat" id="work">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">ผลงานล่าสุด</span><span class="tag">Voice AI</span>
+      <h2>บอทเสียงภาษาไทยโทรขายสินค้า OSUKA</h2>
+      <p>บอทโทรออกที่แนะนำเลื่อยตัดกิ่งสูงไร้สาย OCPS427-D1 โดยทำตามกฎความปลอดภัย 5 ข้อ ราคาและข้อมูลสินค้าดึงจากไฟล์ผ่าน tool เท่านั้น LLM ไม่ได้จำเอง</p>
+      <ol>
+        <li>ประโยคแรกบอกว่าเป็น AI และถามว่าสะดวกคุยไหม</li>
+        <li>ตรวจ consent ก่อนโทร ลูกค้าที่ไม่ยินยอมจะไม่ถูกโทรเลย</li>
+        <li>ถ้าไม่รู้คำตอบ ให้คนติดต่อกลับแทนการเดา</li>
+        <li>ลูกค้าบอกหยุด จบสายภายใน 2 ตาและบันทึก DO_NOT_CALL</li>
+        <li>เสนอขายไม่เกิน 2 ครั้ง สายยาวไม่เกิน 3 นาที</li>
+      </ol>
+      <div class="stats">
+        <div><b>15/15</b>เคส QA ผ่าน</div>
+        <div><b>15</b>pytest ผ่าน</div>
+        <div><b>11</b>บั๊กที่บันทึกและแก้</div>
+      </div>
+      <div class="btns">
+        <a class="btn p" href="https://drive.google.com/file/d/1qf8cmTSZsrT4_pXhVnCl7dPOAyWRog0t/view?usp=sharing" target="_blank" rel="noopener">ดูคลิปเดโม</a>
+        <a class="btn" href="https://github.com/pragasit-blip/voicebot-practice" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="flow" aria-label="สถาปัตยกรรมของบอท">
+      <div>คอนโซลบนเบราว์เซอร์<small>เลือกลูกค้า ตรวจสถานะ consent แล้วเริ่มสาย</small></div><i>↓</i>
+      <div>ElevenLabs Agent<small>ฟังเสียง → LLM → พูดเสียงไทย</small></div><i>↓</i>
+      <div>FastAPI + rules.py<small>get_price, log_outcome, book_callback</small></div><i>↓</i>
+      <div>CRM จำลอง<small>บันทึกผลสาย + webhook หลังวางสายกันข้อมูลหาย</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{border-bottom:1px solid var(--line);background:var(--bg)}.proj:nth-of-type(even){background:var(--card)}
+.proj .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.proj:nth-of-type(even) .shots{order:-1}
+.proj h3{font-size:clamp(24px,3vw,34px);margin:8px 0 6px}
+.proj .st{color:var(--mute);font-size:14px;margin-bottom:14px}
+.proj h4{margin:16px 0 4px;font-size:16px}
+.proj p{margin:0}
+.proj ul{margin:0;padding-left:20px}.proj li{margin-bottom:4px}
+.learn{margin-top:16px;padding:14px 16px;background:var(--pk);border-radius:12px;font-weight:600}
+.shots{display:grid;gap:12px}
+.shots figure{margin:0}
+.shots a{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.demo{background:var(--em);color:var(--bg);border-color:var(--em)}
+@media(max-width:820px){.proj .grid{grid-template-columns:1fr}.proj:nth-of-type(even) .shots{order:0}}
+</style>
+
+<section class="proj" id="sourcing"><div class="wrap grid">
+  <div>
+    <span class="tag">ทำให้องค์กร</span><span class="tag">ออกรายการ YouTube และไลฟ์สด</span>
+    <h3>Sourcing &amp; Scoring Agent</h3>
+    <div class="st">UiPath Maestro · Agent Builder · Web Search · Context Grounding · RPA</div>
+    <h4>ปัญหา</h4>
+    <p>บริษัทในเครือต้องหาผู้ขายสินค้าเอง และต้องตรวจความน่าเชื่อถือทีละเจ้า</p>
+    <h4>สิ่งที่ผมทำ</h4>
+    <ul>
+      <li>RPA อ่านตารางสินค้าแล้วส่งต่อให้ agent</li>
+      <li>Agent ค้นหาใช้ Web Search หาตัวแทนจำหน่ายที่มีสินค้าครบ ถ้าไม่มีเจ้าไหนครบจะคัด 3 เจ้าที่มีมากที่สุด หาไม่เจอจะส่งต่อให้คน</li>
+      <li>Agent ให้คะแนนแยกผู้ขายเดิมกับผู้ขายใหม่ ใช้เกณฑ์ที่เก็บใน Context Grounding เช่น ทุนจดทะเบียนเกิน 1 ล้าน อยู่กรุงเทพฯ และข้อมูลติดต่อครบ</li>
+      <li>ให้คะแนน 0–100 แปลงเป็นเกรด พร้อมเหตุผล ส่งออกเป็น JSON ให้ RPA ใช้ต่อ</li>
+      <li>บริษัทในเครือดูคะแนนกับเหตุผลแล้วเลือกเอง</li>
+    </ul>
+    <div class="learn">AI ทำหน้าที่ค้นหาและจัดอันดับ คนเป็นผู้ตัดสินใจ และระบบต้องมีทางออกเมื่อ AI ไม่แน่ใจ</div>
+  </div>
+  <div class="shots">
+    <figure><a href="img/maestro.jpg" target="_blank"><img src="img/maestro.jpg" alt="อธิบาย flow Sourcing & Scoring บน UiPath Maestro"></a><figcaption>อธิบาย flow บน UiPath Maestro (มีขั้น Reviewing by Human)</figcaption></figure>
+    <div class="two">
+      <figure><a href="img/sourcing_prompt.jpg" target="_blank"><img src="img/sourcing_prompt.jpg" alt="System prompt ของ agent ค้นหาผู้ขาย"></a><figcaption>Prompt ของ agent ค้นหา + Web Search tool</figcaption></figure>
+      <figure><a href="img/scoring_prompt.jpg" target="_blank"><img src="img/scoring_prompt.jpg" alt="System prompt ของ agent ให้คะแนน"></a><figcaption>Prompt ของ agent ให้คะแนน + Context Grounding</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="proj" id="freshflow"><div class="wrap grid">
+  <div>
+    <span class="tag demo">Demo</span>
+    <h3>FreshFlow: วางแผนสั่งซื้อสินค้าสด</h3>
+    <div class="st">UiPath Maestro · Agent Builder · RPA · UiPath Apps</div>
+    <h4>ปัญหา</h4>
+    <p>สินค้าสดเสียง่าย สั่งน้อยไปของขาด สั่งเยอะไปของเสีย และสถานการณ์ขนส่งเปลี่ยนตลอด</p>
+    <h4>สิ่งที่ผมทำ</h4>
+    <ul>
+      <li>RPA ดึงสต๊อกและประวัติการขายพร้อมกัน เพื่อดูว่าสินค้าไหนขายดีและสินค้าไหนใกล้หมด</li>
+      <li>Agent คำนวณจำนวนสั่งตามกฎ ได้แก่ อายุสินค้า ระยะเวลาที่ขายทัน การปัดตาม MOQ และราคาตามขั้นจำนวน</li>
+      <li>Agent พยากรณ์อ่านข่าวการขนส่งจริง แล้วปรับจำนวนพร้อมเหตุผล</li>
+      <li>คำสั่งซื้อมูลค่าสูงหรือเสี่ยงสูงต้องให้ฝ่ายจัดซื้ออนุมัติก่อน แล้วระบบจึงส่งอีเมลถึงซัพพลายเออร์</li>
+    </ul>
+    <div class="learn">ตัวเลขที่ต้องแม่นใช้กฎคุม งานตีความให้ AI ทำ และผมทดสอบผลของ agent กับค่าที่คำนวณไว้ล่วงหน้า</div>
+  </div>
+  <div class="shots">
+    <figure><a href="img/freshflow.jpg" target="_blank"><img src="img/freshflow.jpg" alt="BPMN flow ของ FreshFlow"></a><figcaption>Flow บน Maestro: ดึงข้อมูลคู่ขนาน → คำนวณ → พยากรณ์ → อนุมัติ → แจ้งซัพพลายเออร์</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="proj" id="otp"><div class="wrap grid">
+  <div>
+    <span class="tag demo">Demo บนระบบจำลอง</span>
+    <h3>OTP Login Automation</h3>
+    <div class="st">UiPath Studio · Long-running workflow · App Task · Browser automation</div>
+    <h4>ปัญหา</h4>
+    <p>ระบบที่บังคับใช้ OTP ทำให้ Robot ล็อกอินเองไม่ได้ จึงต้องมีคนนั่งทำทั้งขั้นตอน</p>
+    <h4>สิ่งที่ผมทำ</h4>
+    <ul>
+      <li>สร้างหน้าล็อกอินจำลองที่มีขั้นตอน OTP ไว้ทดสอบ ไม่แตะระบบจริง</li>
+      <li>Robot กรอก username/password แล้วกดขอ OTP เอง</li>
+      <li>Robot ส่งฟอร์มทางอีเมลให้ผู้รับผิดชอบ แล้วพักงานรอ (Wait for App Task and Resume)</li>
+      <li>คนกรอก OTP แล้ว Robot ทำงานต่อจนล็อกอินสำเร็จ ถ้า OTP ผิดจะรีเฟรชและขอใหม่</li>
+    </ul>
+    <div class="learn">จุดที่ต้องยืนยันตัวตนให้คนทำ ส่วนที่เหลือให้ Robot ทำ ระบบจริงต้องไม่ข้าม CAPTCHA</div>
+  </div>
+  <div class="shots">
+    <figure><a href="img/mock_login.jpg" target="_blank"><img src="img/mock_login.jpg" alt="หน้าล็อกอินจำลองสำหรับเดโม"></a><figcaption>หน้าล็อกอินจำลองที่ผมสร้างเองสำหรับเดโม ไม่ใช่เว็บจริงของกรมสรรพากร</figcaption></figure>
+    <div class="three">
+    <figure><a href="img/otp_selector.jpg" target="_blank"><img src="img/otp_selector.jpg" alt="ตั้งค่า Use Browser ใน UiPath"></a><figcaption>ตั้งค่า Use Browser ผูกกับหน้าเว็บ</figcaption></figure>
+    <figure><a href="img/otp_form.jpg" target="_blank"><img src="img/otp_form.jpg" alt="ฟอร์มกรอก OTP ที่ส่งให้คน"></a><figcaption>ฟอร์มที่คนกรอก OTP</figcaption></figure>
+    <figure><a href="img/otp_workflow.jpg" target="_blank"><img src="img/otp_workflow.jpg" alt="Workflow หลังบ้านใน UiPath"></a><figcaption>Workflow: พักรอคน → กรอก → ตรวจ error → วนใหม่</figcaption></figure>
+ </div>
+  </div>
+</div></section>
+
+<style>
+.small{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.box{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--bg)}
+.box h3{font-size:22px;margin:8px 0}
+.box p{margin:0 0 8px}
+.box .st{color:var(--mute);font-size:14px;margin-bottom:12px}
+.box video{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;margin-top:auto}
+.box{display:flex;flex-direction:column}
+@media(max-width:820px){.small{grid-template-columns:1fr}}
+</style>
+<section id="more" style="background:var(--card);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2 style="margin-bottom:22px">งานอื่น</h2>
+  <div class="small">
+    <div class="box">
+      <span class="tag demo">Demo เสนอทีม</span>
+      <h3>Leave Approval Agent</h3>
+      <p>RPA จับอีเมลขอลา ดึงจำนวนวันและเหตุผล แล้วให้ agent เทียบกับวันลาคงเหลือและเสนอผลพร้อมเหตุผล หัวหน้าเป็นคนอนุมัติ หลังจากนั้นระบบตัดยอดวันลาและแจ้งผู้ขอลาทางอีเมล</p>
+      <div class="st">RPA · AI Agent · Email · Human approval</div>
+      <video controls preload="metadata" src="vid/leave.mp4"></video>
+    </div>
+    <div class="box">
+      <span class="tag demo">Demo</span>
+      <h3>Autopilot เคลมประกัน</h3>
+      <p>พนักงานที่จุดเกิดเหตุส่งรูปเข้าแชท Autopilot ระบบอ่านรูปด้วย OCR วิเคราะห์ภาพ และประเมินความเสียหายโดยอ้างอิง context ที่เตรียมไว้</p>
+      <div class="st">UiPath Autopilot · OCR · Image analysis</div>
+      <video controls preload="metadata" src="vid/autopilot.mp4"></video>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ev{background:linear-gradient(180deg,var(--sky),var(--bg))}
+.ev .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;align-items:center}
+.ev p{max-width:36em}
+.ev ul{padding-left:20px}
+.ev figure{margin:0}.ev img{border-radius:16px}.ev figcaption{font-size:13px;margin-top:6px;opacity:.75}
+@media(max-width:820px){.ev .grid{grid-template-columns:1fr}}
+</style>
+<section class="ev" id="events"><div class="wrap grid">
+  <div>
+    <h2>นำเดโมขึ้นเวทีและบูท</h2>
+    <p>ผมนำเดโม Agentic, RAG และ Autopilot ที่ออกแบบเองไปนำเสนอต่อผู้ชมจริง และอธิบายเรื่องเทคนิคให้ลูกค้ากับผู้บริหารเห็นประโยชน์ทางธุรกิจ</p>
+    <ul>
+      <li>UiPath FUSION Summit Bangkok</li>
+      <li>บูทงานอีเวนต์ขององค์กร</li>
+      <li>แขกรับเชิญรายการ YouTube และไลฟ์ Facebook</li>
+    </ul>
+  </div>
+  <figure><a href="img/booth.jpg" target="_blank"><img src="img/booth.jpg" alt="ประกาศิตคุยกับผู้เข้าชมที่บูท"></a><figcaption>คุยกับผู้เข้าชมที่บูท</figcaption></figure>
+</div></section>
+
+<style>
+.exp{border-top:1px solid var(--line)}
+.exp .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+.job{border-left:2px solid var(--em);padding:0 0 22px 18px}
+.job h3{font-size:20px}.job .d{color:var(--mute);font-size:14px;margin:2px 0 6px}
+.job ul{margin:0;padding-left:20px}
+.skills div{margin-bottom:16px}.skills b{display:block;margin-bottom:6px}
+@media(max-width:820px){.exp .grid{grid-template-columns:1fr}}
+</style>
+<section class="exp" id="exp"><div class="wrap grid">
+  <div>
+    <h2 style="margin-bottom:22px">ประสบการณ์</h2>
+    <div class="job"><h3>AI &amp; Automation Developer · Automat Consulting</h3><div class="d">พ.ย. 2024 – ปัจจุบัน</div>
+      <ul>
+        <li>ส่งมอบงาน UiPath ให้ลูกค้าองค์กร ตั้งแต่เก็บ requirement จนถึงส่งมอบ</li>
+        <li>ปรับ process RPA ของ Toyota ให้ตรงตามมาตรฐานลูกค้า</li>
+        <li>พัฒนา bot ให้ Thai Mitsuwa เตรียมข้อมูลเข้า SAP ดึงข้อมูลจากเว็บและธนาคาร และสร้างเอกสาร</li>
+        <li>ออกแบบโซลูชัน PO-to-SO ผ่าน ERP API ให้ลูกค้าที่มีทีมใน 8 ประเทศ</li>
+      </ul></div>
+    <div class="job"><h3>Web Developer · SCG</h3><div class="d">ม.ค. 2024 – พ.ค. 2024</div></div>
+    <div class="job"><h3>Game Developer · ฟรีแลนซ์</h3><div class="d">ธ.ค. 2022 – ก.ย. 2023</div></div>
+    <div class="job"><h3>ปริญญาตรี เทคโนโลยีสารสนเทศ · สจล.</h3><div class="d">2023</div></div>
+  </div>
+  <div class="skills">
+    <h2 style="margin-bottom:22px">ทักษะ</h2>
+    <div><b>Agentic &amp; AI</b><span class="tag">UiPath Maestro</span><span class="tag">Agent Builder</span><span class="tag">Prompt engineering</span><span class="tag">RAG</span><span class="tag">Autopilot</span><span class="tag">ElevenLabs</span></div>
+    <div><b>RPA</b><span class="tag">UiPath Studio</span><span class="tag">REFramework</span><span class="tag">Orchestrator</span><span class="tag">UiPath Apps</span></div>
+    <div><b>Code</b><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">pytest</span><span class="tag">Git</span><span class="tag">C# / .NET</span></div>
+    <div><b>ทำงานกับคน</b><span class="tag">เก็บ requirement</span><span class="tag">นำเสนอผู้บริหาร</span><span class="tag">Jira / Confluence</span></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--em);color:var(--bg);padding:56px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end}
+footer h2{max-width:14em}
+footer a{font-weight:600;color:inherit}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>ยินดีพูดคุยเรื่องงาน Voice AI และ Automation</h2>
+  <div>
+    <div>อีเมล: <a href="mailto:pragasit116@gmail.com">pragasit116@gmail.com</a></div>
+    <div>GitHub: <a href="https://github.com/pragasit-blip" target="_blank" rel="noopener">github.com/pragasit-blip</a></div>
+    <div>กรุงเทพมหานคร</div>
+  </div>
+</div></footer>
+
+<script>{
+const P=[["บอทเสียงโทรขาย OSUKA","Voice AI · งานล่าสุด","ElevenLabs · FastAPI · pytest","work"],
+["Sourcing & Scoring Agent","ทำให้องค์กร · ออกรายการสด","Maestro · Agent Builder · Web Search","sourcing"],
+["FreshFlow วางแผนสั่งซื้อ","Demo","Maestro · Agent · RPA","freshflow"],
+["OTP Login Automation","Demo บนระบบจำลอง","UiPath Studio · App Task","otp"],
+["Leave Approval & Autopilot เคลมประกัน","Demo","RPA · Agent · Autopilot","more"],
+["นำเดโมขึ้นเวทีและบูท","อีเวนต์","FUSION Summit · YouTube · Facebook Live","events"]];
+document.getElementById('rows').innerHTML=P.map(p=>`<div class="row"><div><b>${p[0]}</b><small>${p[1]}</small></div><span>${p[2]}</span><a href="#${p[3]}">ดู</a></div>`).join('');
+}</script>
+<style>
+#lb{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh}
+#lb::backdrop{background:rgba(8,20,36,.85)}
+#lb img{max-width:94vw;max-height:88vh;border-radius:8px;background:#fff}
+#lb button{position:fixed;top:14px;right:14px;width:48px;height:48px;border:0;border-radius:99px;background:#fff;color:#111;font-size:26px;cursor:pointer}
+#lb p{color:#fff;text-align:center;margin:8px 0 0;font-size:14px}
+</style>
+<dialog id="lb"><button aria-label="ปิด">×</button><img alt=""><p></p></dialog>
+<script>{
+const d=document.getElementById('lb'),im=d.querySelector('img'),cap=d.querySelector('p');
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="img/"]');if(!a)return;e.preventDefault();
+const i=a.querySelector('img');im.src=a.getAttribute('href');im.alt=i?i.alt:'';cap.textContent=a.parentElement.querySelector('figcaption')?.textContent||'';d.showModal()});
+d.addEventListener('click',e=>{if(e.target!==im)d.close()});
+}</script>
+</body>
+</html>

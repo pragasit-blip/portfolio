@@ -4,7 +4,7 @@
 
 # ประกาศิต บริบูรณ์ · Pragasit Boriboon
 
-**AI & Automation Developer · Voice AI · Agentic Automation**
+**AI & Automation Developer · Agentic Automation**
 
 ออกแบบระบบที่ให้ RPA, AI agent และคนทำงานร่วมกัน
 
@@ -20,19 +20,12 @@
 
 | ผลงาน | ประเภท | เครื่องมือ | ดู |
 |---|---|---|:---:|
-| **บอทเสียงภาษาไทยโทรขาย OSUKA** | Voice AI · ล่าสุด | ElevenLabs · Python · FastAPI · pytest | [เว็บ](https://pragasit-blip.github.io/portfolio/#work) · [โค้ด](https://github.com/pragasit-blip/voicebot-practice) · [คลิป](https://drive.google.com/file/d/1qf8cmTSZsrT4_pXhVnCl7dPOAyWRog0t/view?usp=sharing) |
 | **Sourcing & Scoring Agent** | ทำให้องค์กร · ออกรายการสด | UiPath Maestro · Agent Builder · Web Search | [เว็บ](https://pragasit-blip.github.io/portfolio/#sourcing) |
 | **FreshFlow วางแผนสั่งซื้อสินค้าสด** | Demo | Maestro · AI Agent · RPA · UiPath Apps | [เว็บ](https://pragasit-blip.github.io/portfolio/#freshflow) |
 | **OTP Login Automation** | Demo บนระบบจำลอง | UiPath Studio · App Task · Browser automation | [เว็บ](https://pragasit-blip.github.io/portfolio/#otp) |
 | **Leave Approval Agent** | Demo เสนอทีม | RPA · AI Agent · Human approval | [เว็บ + คลิป](https://pragasit-blip.github.io/portfolio/#more) |
 | **Autopilot เคลมประกัน** | Demo | UiPath Autopilot · OCR · Image analysis | [เว็บ + คลิป](https://pragasit-blip.github.io/portfolio/#more) |
 | **นำเดโมขึ้นเวทีและบูท** | อีเวนต์ | UiPath FUSION Summit · YouTube · Facebook Live | [เว็บ](https://pragasit-blip.github.io/portfolio/#events) |
-
-## จุดเด่นจากบอทเสียง OSUKA
-
-- ทำตามกฎความปลอดภัย 5 ข้อ เช่น บอกตั้งแต่ประโยคแรกว่าเป็น AI ตรวจ consent ก่อนโทร และจบสายเมื่อลูกค้าขอหยุด
-- ราคาดึงจากไฟล์ผ่าน tool เท่านั้น ไม่ให้ LLM จำเอง
-- เคส QA ผ่าน **15/15** · pytest ผ่าน **15** ข้อ · บันทึกและแก้บั๊ก **11** ข้อ
 
 ## ประสบการณ์
 
